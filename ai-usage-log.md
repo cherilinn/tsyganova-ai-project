@@ -37,6 +37,7 @@
 | :--- | :--- | :--- | :--- |
 | 2026-12-25 | Веб-ИИ (Gemini) | Подобраны инструменты (OpenCode Desktop + GitHub Desktop), проанализированы 4 PDF-презентации (01–04), подготовлены конспекты, ДЗ и стартовая конфигурация проекта. | `.gitignore`, `AGENTS.md`, `ai-usage-log.md`, `desktop-tasks.md`, `lectures-summary.md`, `homework-summary.md` |
 | 2026-12-25 | Пользователь | Установка GitHub Desktop и OpenCode Desktop, создание репозитория, размещение стартовых файлов и первый коммит (Initial setup). | Корень `C:\Users\cherry\Desktop\ai` |
-| 2026-12-25 | OpenCode Desktop (DeepSeek V4.1 Flash) | Прочитаны `AGENTS.md`, `ai-usage-log.md` и `desktop-tasks.md`; выполнена задача `TASK-01`: созданы папки `images`, `ai-review`, `lectures-summary`, создан пустой файл `art-design-document.md`, перемещены `lectures-summary.md` и `homework-summary.md` в папку `lectures-summary/`; отмечены пункты и статус в `desktop-tasks.md`. | Созданы: папки `images/`, `ai-review/`, `lectures-summary/`, файл `art-design-document.md`; перемещены: `lectures-summary.md` → `lectures-summary/lectures-summary.md`, `homework-summary.md` → `lectures-summary/homework-summary.md`; изменены: `desktop-tasks.md`, `ai-usage-log.md` |
+| 2026-12-25 | OpenCode Desktop (DeepSeek V4.1 Flash) | Прочитаны `AGENTS.md`, `ai-usage-log.md` и `desktop-tasks.md`; в ветке `task-02-move-image` выполнена задача `TASK-02`: изображение перемещено и переименовано без открытия содержимого; отмечены пункты и статус в `desktop-tasks.md`. | Создана папка `images/`; перемещён и переименован файл `raw-images/test.png` → `images/matangi.png`; изменены: `desktop-tasks.md`, `ai-usage-log.md` |
 
 <!-- TASK-01 выполнен OpenCode Desktop 2026-12-25 -->
+<!-- TASK-02 выполнен OpenCode Desktop 2026-12-25 -->
