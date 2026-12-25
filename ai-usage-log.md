@@ -9,7 +9,9 @@
 ### 2. Десктопный ИИ-агент: OpenCode Desktop (исполнитель на ПК)
 - **Роль в проекте:** локальный ИИ-агент с доступом к рабочей папке `C:\Users\cherry\Desktop\ai` (файловые операции: создание/перемещение/редактирование файлов и папок, ведение лога, работа с Git).
 - **Выбран по критериям:** работает в России напрямую (в т.ч. без VPN), имеет графический интерфейс без необходимости вручную работать в консоли, предоставляет бесплатные встроенные модели (рекомендована `DeepSeek V4.1 Flash`).
-- **Примечание:** *раздел подлежит дополнению самим OpenCode Desktop после первого запуска (модель, подтверждение прочтения инструкций).*
+- **Модель, которой выполняется работа:** `DeepSeek V4.1 Flash` (ID модели: `deepseek-v4.1-flash-free`, провайдер `opencode`).
+- **Примечание:** *раздел дополняется самим OpenCode Desktop по мере работы.*
+- **Подтверждение OpenCode Desktop:** файлы `AGENTS.md`, `ai-usage-log.md` и `desktop-tasks.md` прочитаны; правила `AGENTS.md` приняты, агент готов к работе строго по ним (работа только внутри `C:\Users\cherry\Desktop\ai`, имена файлов и папок в нижнем регистре через дефис, ничего не удалять без согласования, после каждой задачи — отчёт в этом логе).
 
 ---
 
@@ -35,5 +37,6 @@
 | :--- | :--- | :--- | :--- |
 | 2026-12-25 | Веб-ИИ (Gemini) | Подобраны инструменты (OpenCode Desktop + GitHub Desktop), проанализированы 4 PDF-презентации (01–04), подготовлены конспекты, ДЗ и стартовая конфигурация проекта. | `.gitignore`, `AGENTS.md`, `ai-usage-log.md`, `desktop-tasks.md`, `lectures-summary.md`, `homework-summary.md` |
 | 2026-12-25 | Пользователь | Установка GitHub Desktop и OpenCode Desktop, создание репозитория, размещение стартовых файлов и первый коммит (Initial setup). | Корень `C:\Users\cherry\Desktop\ai` |
+| 2026-12-25 | OpenCode Desktop (DeepSeek V4.1 Flash) | Прочитаны `AGENTS.md`, `ai-usage-log.md` и `desktop-tasks.md`; выполнена задача `TASK-01`: созданы папки `images`, `ai-review`, `lectures-summary`, создан пустой файл `art-design-document.md`, перемещены `lectures-summary.md` и `homework-summary.md` в папку `lectures-summary/`; отмечены пункты и статус в `desktop-tasks.md`. | Созданы: папки `images/`, `ai-review/`, `lectures-summary/`, файл `art-design-document.md`; перемещены: `lectures-summary.md` → `lectures-summary/lectures-summary.md`, `homework-summary.md` → `lectures-summary/homework-summary.md`; изменены: `desktop-tasks.md`, `ai-usage-log.md` |
 
-<!-- Ожидается запись от OpenCode Desktop после выполнения TASK-01 -->
+<!-- TASK-01 выполнен OpenCode Desktop 2026-12-25 -->
