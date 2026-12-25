@@ -1,0 +1,12 @@
+# Локальные служебные файлы Obsidian
+.obsidian/
+
+# Системный мусор Windows и macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Временные файлы и секреты (на будущее)
+.env
+*.tmp
+*.bak
